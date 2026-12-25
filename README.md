@@ -1,7 +1,6 @@
  ## 👋 Hey there, I’m Rothana!
 
 🎓 Information Technology Engineering student <br/>
-📍 Curious mind | Purpose-driven | <br/>
 
 Welcome to my GitHub — a space where I learn, build, experiment, and grow in tech.
 
@@ -10,10 +9,6 @@ Welcome to my GitHub — a space where I learn, build, experiment, and grow in t
 I share my tech learning journey and experiences on [YouTube](https://www.youtube.com/@ronrothanaa)<br/>
 I also post some fun vlogs because life isn’t only about code 😄 [ClickHere!](https://youtu.be/iWbOjosspWg?si=7IeY37YM61AOQsC0)<br/>
 
-🌍 Exchange & International Experience
-
-Exchange Student at Osaka Metropolitan University (Japan) <br/>
-Represented Cambodia in academic presentations and public discussions, gaining a global perspective on education, technology, and social impact. [Check it out](https://www.omu.ac.jp/expo2025/info/reports/entry-92505.html)<br/>
 
  # 💻 Tech Stack
  
